@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rail: #111110;
+  --color-accent: #CBFF4D;
+  --color-bg-app: #F5F5F0;
+  --color-bg-card: #FFFFFF;
+  --color-text-main: #111110;
+  --color-text-muted: #717171;
+  --color-border-color: #E5E5E0;
+
+  --color-surface: #FFFFFF;
+  --color-s2: #F5F5F0;
+  --color-danger: #ef4444;
+  --color-border: #E5E5E0;
+  --color-text-2: #717171;
+
+  --font-display: var(--font-syne), sans-serif;
+  --font-sans: var(--font-dm-sans), sans-serif;
+  --font-mono: var(--font-dm-mono), monospace;
+}
+
+body {
+  background-color: var(--color-bg-app);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272726;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a39;
+}
+
+/* Custom Utility Animations */
+.animate-spin-slow {
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

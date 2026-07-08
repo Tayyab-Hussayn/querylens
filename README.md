@@ -6,6 +6,12 @@ QueryLens is a full-stack database administration tool designed to replace raw C
 
 ---
 
+## Demo
+
+https://github.com/user-attachments/assets/86f322eb-7d85-4279-b050-351f5b7555a9
+
+---
+
 ## Overview
 
 Most database tools force a tradeoff: either you get a friendly UI with limited capability, or full power through a CLI with a steep learning curve. QueryLens closes that gap. It auto-discovers installed database engines on your machine, connects with minimal manual input, and gives you complete control — schema editing, relationship mapping, indexing, backups, and a full SQL console — all from the browser.
